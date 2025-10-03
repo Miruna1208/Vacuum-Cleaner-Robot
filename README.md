@@ -34,7 +34,7 @@
 
 ## Demo
 🎥 Project demonstration video (hardware in action):  
-👉 [Download demo video](media/WhatsApp Video 2025-10-03 at 12.56.02_1375227c.mp4")  
+👉 [WhatsApp Video Demo](media/WhatsApp%20Video%202025-10-03%20at%2012.56.02_1375227c.mp4)
 
 *(You can replace the path above with the real video file path if you upload it to the repo, e.g., `assets/demo.mp4` or via GitHub Releases.)*  
 
